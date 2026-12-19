@@ -1,0 +1,4 @@
+name = "naser-social-2"
+compatibility_date = "2026-12-19"
+compatibility_flags = ["nodejs_compat", "nodejs_compat_populate_process_env"]
+pages_build_output_dir = "."
